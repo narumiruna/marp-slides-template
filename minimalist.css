@@ -92,13 +92,17 @@ code {
 pre {
   padding: 1em;
   border-radius: 16px;
-  background: var(--minimalist-soft);
+  background: #f3f6fa;
   font-size: 0.875em;
   text-align: left;
 }
 
-.hljs-keyword, .hljs-title { font-weight: bold; }
-.hljs-comment, .hljs-quote { color: var(--minimalist-muted); }
+pre code { color: #202d3b; }
+pre .hljs-keyword { color: #235795; font-weight: bold; }
+pre .hljs-title { color: #17566a; font-weight: bold; }
+pre .hljs-built_in { color: #284966; }
+pre .hljs-number { color: #91441f; }
+pre .hljs-comment, pre .hljs-quote { color: #566477; }
 
 img { max-width: 100%; }
 
