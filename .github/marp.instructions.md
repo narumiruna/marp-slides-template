@@ -6,7 +6,22 @@ Marpit is a framework for creating beautiful slide decks from Markdown. It power
 
 ---
 
-## Getting Started
+## Build HTML slides with Marp CLI
+
+From the repository root, run:
+
+```sh
+bun install
+bun run build
+```
+
+Marp converts `README.md` to `build/index.html` and the Markdown files in `docs/` to HTML in `build/docs/`.
+
+To build only the template, run `bun run marp docs/template.md -o build/docs/template.html`.
+
+---
+
+## Getting Started with the Marpit API
 
 ### 1. Install Marpit
 

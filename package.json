@@ -1,0 +1,10 @@
+{
+  "name": "marp-slides-template",
+  "private": true,
+  "scripts": {
+    "build": "marp README.md -o build/index.html && marp -I docs -o build/docs"
+  },
+  "devDependencies": {
+    "@marp-team/marp-cli": "^4.5.1"
+  }
+}
