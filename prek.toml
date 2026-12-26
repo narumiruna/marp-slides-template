@@ -1,0 +1,15 @@
+#:schema https://www.schemastore.org/prek.json
+
+fail_fast = true
+
+[[repos]]
+repo = "local"
+
+[[repos.hooks]]
+id = "zizmor"
+name = "Check GitHub Actions with zizmor"
+entry = "uvx zizmor --pedantic .github"
+language = "system"
+pass_filenames = false
+always_run = true
+priority = 4

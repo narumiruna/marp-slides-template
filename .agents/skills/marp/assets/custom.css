@@ -1,0 +1,7 @@
+/* @theme custom */
+@import 'gaia';
+
+section {
+  background-color: #222;
+  color: #fff;
+}
