@@ -1,6 +1,6 @@
 ---
 marp: true
-theme: gaia
+theme: minimalist
 paginate: true
 math: katex
 ---
@@ -10,7 +10,7 @@ math: katex
 
 # Marp Slides Template
 
-Markdown, code, and equations in one deck
+Markdown, code, equations, and Mermaid diagrams
 
 ---
 
@@ -56,6 +56,54 @@ $$
 \bar{x} = \frac{1}{n} \sum_{i=1}^{n} x_i
         = \frac{4 + 8 + 9}{3} = 7.
 $$
+
+---
+
+## Trace the calculation
+
+Divide the total by the number of values to get the mean.
+
+```mermaid
+flowchart LR
+    accDescr: The values 4, 8, and 9 sum to 21. Dividing 21 by the count of 3 gives a mean of 7.
+    V("START<br/><b>4, 8, 9</b>") --> S("TOTAL<br/><b>21</b>")
+    V --> C("COUNT<br/><b>3</b>")
+    S --> M("MEAN<br/><b>21÷3 = 7</b>")
+    C --> M
+```
+
+---
+
+## Follow the function call
+
+The program passes the list to `mean` and gets `7.0` back.
+
+```mermaid
+sequenceDiagram
+    accDescr: The user enters 4, 8, and 9. The program calls mean, gets 7.0 back, and displays it.
+    participant User
+    participant Program
+    participant Mean as mean
+    User->>Program: Enter 4, 8, 9
+    Program->>Mean: mean([4, 8, 9])
+    Mean-->>Program: 7.0
+    Program-->>User: Display 7.0
+```
+
+---
+
+## Check for an empty list
+
+Wait for the first value before calling `mean` to avoid dividing by zero.
+
+```mermaid
+stateDiagram-v2
+    accDescr: Adding the first value makes the list ready. Removing the last value makes it empty again.
+    direction LR
+    Ready --> Empty: Remove the last value
+    Empty --> Ready: Add the first value
+    [*] --> Empty
+```
 
 ---
 

@@ -2,9 +2,16 @@
   "name": "marp-slides-template",
   "private": true,
   "scripts": {
-    "build": "marp slides.md -o build/index.html"
+    "build": "marp slides.md -o build/index.html",
+    "server": "marp --server .",
+    "watch": "marp slides.md -o build/index.html --watch"
+  },
+  "marp": {
+    "themeSet": "./minimalist.css",
+    "engine": "./marp-mermaid.mjs"
   },
   "devDependencies": {
-    "@marp-team/marp-cli": "^4.5.1"
+    "@marp-team/marp-cli": "^4.5.1",
+    "beautiful-mermaid": "1.1.3"
   }
 }

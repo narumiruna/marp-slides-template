@@ -24,6 +24,8 @@ Separate slides with `---` on its own line, with a blank line on each side.
 Prefix a local directive with `_` to apply it to the current slide only.
 
 - Use `-` for a static list and `*` to reveal bullets one at a time in an interactive HTML presentation.
+- Use fenced `mermaid` blocks for diagrams.
+  Add a one-line `accDescr:` after the diagram type for the image's alternative text.
 - Use ordinary HTML comments for speaker notes, not for private information.
 - Use `![Alt text](path)` for images and `![bg](path)` for a background.
   Check image paths relative to the exported HTML because the local build does not copy assets.
@@ -33,6 +35,7 @@ For other formatting options, check the [Marpit directives](https://marpit.marp.
 ## Build and verify HTML
 
 Use the project's Marp CLI, not a global installation or a new renderer.
+The `marp.themeSet` setting in `package.json` loads `minimalist.css` for decks with `theme: minimalist`.
 Run `bun install --frozen-lockfile` if dependencies are missing.
 
 - Run `bun run build` to convert `slides.md` to `build/index.html`.

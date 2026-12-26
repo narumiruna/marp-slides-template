@@ -1,6 +1,6 @@
 ---
 marp: true
-theme: gaia
+theme: minimalist
 header: '[Short title]'
 footer: '[Presenter or event]'
 paginate: true
