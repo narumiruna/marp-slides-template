@@ -98,10 +98,13 @@ pre {
 }
 
 pre code { color: #202d3b; }
-pre .hljs-keyword { color: #235795; font-weight: bold; }
-pre .hljs-title { color: #17566a; font-weight: bold; }
-pre .hljs-built_in { color: #284966; }
-pre .hljs-number { color: #91441f; }
+pre .hljs-keyword { color: #a33622; font-weight: bold; }
+pre .hljs-title { color: #1648bf; font-weight: bold; }
+pre .hljs-built_in { color: #00594f; }
+pre .hljs-params, pre .hljs-property { color: #885000; }
+pre .hljs-string { color: #006347; }
+pre .hljs-number, pre .hljs-literal { color: #7332a5; }
+pre .hljs-operator { color: #00625e; }
 pre .hljs-comment, pre .hljs-quote { color: #566477; }
 
 img { max-width: 100%; }
