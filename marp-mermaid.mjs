@@ -50,7 +50,7 @@ function styleDiagram(svg) {
       </marker>`)
 }
 
-function mermaid({ renderer, utils }) {
+export default function mermaid({ renderer, utils }) {
   const fence = renderer.rules.fence
 
   renderer.rules.fence = (tokens, index, ...args) => {
@@ -77,5 +77,3 @@ function mermaid({ renderer, utils }) {
     return `<img class="mermaid" alt="${alt}" src="data:image/svg+xml;base64,${data}">`
   }
 }
-
-export default ({ marp }) => marp.use(mermaid)

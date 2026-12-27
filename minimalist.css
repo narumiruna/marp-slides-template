@@ -13,6 +13,7 @@ section {
   --minimalist-soft: #f6f8fb;
   --minimalist-focus: #718096;
   --gutter: 96px;
+  --base-font-size: 34px;
 
   display: flex;
   flex-direction: column;
@@ -21,7 +22,7 @@ section {
   color-scheme: light;
   background: #fff;
   color: var(--minimalist-ink);
-  font: 34px/1.55 Inter, "Helvetica Neue", Arial, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  font: var(--base-font-size)/1.55 Inter, "Helvetica Neue", Arial, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
 }
 
 section > * {
@@ -51,7 +52,7 @@ section.lead h1 + p, header, footer, section::after {
 
 header, footer, section::after {
   position: absolute;
-  font-size: 0.625em;
+  font-size: calc(var(--base-font-size) * 0.625);
   font-variant-numeric: tabular-nums;
   padding: 0;
 }

@@ -8,7 +8,7 @@
   },
   "marp": {
     "themeSet": "./minimalist.css",
-    "engine": "./marp-mermaid.mjs"
+    "engine": "./marp-engine.mjs"
   },
   "devDependencies": {
     "@marp-team/marp-cli": "^4.5.1",

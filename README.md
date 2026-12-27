@@ -25,10 +25,17 @@ The example deck and the [slide template](.agents/skills/marp/assets/slides.md) 
 Edit [`minimalist.css`](minimalist.css) to change their shared styles. The `pre` rules set the code block colors without changing inline code.
 Marp CLI loads the theme through [`package.json`](package.json).
 
-- Run `bun run marp:server` to preview [slides.md](http://127.0.0.1:8080/slides.md) in your browser. Marp serves the repository root, so use it only on a trusted network.
-- Run `bun run marp:watch` to rebuild `build/index.html` each time you save `slides.md`.
+- Run `bun run server` to preview [slides.md](http://127.0.0.1:8080/slides.md) in your browser. Marp serves the repository root, so use it only on a trusted network.
+- Run `bun run watch` to rebuild `build/index.html` each time you save `slides.md`.
 
 For more formatting options, see the [Marpit directives](https://marpit.marp.app/directives).
+
+### Automatic text sizing
+
+The [Marp engine](marp-engine.mjs) checks each `minimalist` slide separately.
+If the content is too tall, it reduces the base font size from 34px to as little as 24px.
+Headings and spacing scale with the text. Headers, footers, and page numbers keep their original size.
+If a slide still overflows at 24px, split it into two slides with `---`.
 
 ### Mermaid diagrams
 
