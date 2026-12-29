@@ -15,6 +15,9 @@ bun run build
 Open `build/index.html` in your browser.
 Use the arrow keys to move through the slides.
 
+In the interactive `minimalist` deck, select the two overlapping squares in the top-right corner of a code block to copy its contents.
+A check mark confirms the copy. If a keyboard icon appears instead, press Ctrl+C or ⌘C to copy the selected code.
+
 ## Edit the presentation
 
 Replace the examples in [`slides.md`](slides.md) with your content.
@@ -29,6 +32,23 @@ Marp CLI loads the theme through [`package.json`](package.json).
 - Run `bun run watch` to rebuild `build/index.html` each time you save `slides.md`.
 
 For more formatting options, see the [Marpit directives](https://marpit.marp.app/directives).
+
+### Include other slides
+
+To split a deck into files, create a `slides/` directory at the repository root and save a chapter as `slides/basics.md`.
+In `slides.md`, put the include comment on its own line. Use `---` between slides as usual.
+
+```md
+# Introduction
+
+---
+
+<!-- include: ./basics.md -->
+```
+
+The [include plugin](marp-include.mjs) reads only regular `.md` files directly under `slides/`.
+It resolves every include from that directory, even in nested includes, and skips each chapter's YAML front matter.
+After editing a chapter, run `bun run build` again or save `slides.md` in watch mode.
 
 ### Automatic text sizing
 

@@ -98,6 +98,35 @@ pre {
   text-align: left;
 }
 
+.code-block { position: relative; }
+.code-block pre { margin: 0; }
+
+@media screen {
+  .code-block pre { padding-inline-end: 64px; }
+
+  .code-block button {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    display: grid;
+    padding: 9px;
+    border: 0;
+    border-radius: 8px;
+    background: transparent;
+    color: var(--minimalist-muted);
+    cursor: pointer;
+  }
+
+  .code-block button:is(:hover, :focus-visible) {
+    background: #fff;
+    color: var(--minimalist-ink);
+  }
+}
+
+@media print {
+  .code-block button { display: none; }
+}
+
 pre code { color: #202d3b; }
 pre .hljs-keyword { color: #a33622; font-weight: bold; }
 pre .hljs-title { color: #1648bf; font-weight: bold; }
